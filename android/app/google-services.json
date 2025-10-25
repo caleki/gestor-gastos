@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "418760281840",
+    "project_id": "gestor-gastos-cff05",
+    "storage_bucket": "gestor-gastos-cff05.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:418760281840:android:3294d845e7cfcec771bc35",
+        "android_client_info": {
+          "package_name": "com.example.gestor_de_gastos"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBkFzQ6GzbOwT6ND5ag8sTaF1e7YFt-Q5c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,38 @@
+name: gestor_de_gastos
+description: "A new Flutter project."
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.2
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_core: ^4.2.0
+  cupertino_icons: ^1.0.8
+  flutter_riverpod: ^3.0.3
+  firebase_auth: ^6.1.1
+  cloud_firestore: ^6.0.3
+  http: ^1.5.0
+  fl_chart: ^1.0.0
+  intl: ^0.20.2
+  json_annotation: ^4.9.0
+  shared_preferences: ^2.5.3
+  google_fonts: ^6.3.2
+  uuid: ^4.5.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  build_runner: ^2.5.4
+  json_serializable: ^6.9.0
+  
+  flutter_lints: ^5.0.0
+
+
+flutter:
+
+  uses-material-design: true
+
+  
